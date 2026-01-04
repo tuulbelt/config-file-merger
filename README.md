@@ -1,3 +1,5 @@
+> **Part of [Tuulbelt](https://github.com/tuulbelt/tuulbelt)** — A collection of zero-dependency tools.
+
 # Config File Merger / `cfgmerge`
 
 [![Tests](https://github.com/tuulbelt/config-file-merger/actions/workflows/test.yml/badge.svg)](https://github.com/tuulbelt/config-file-merger/actions/workflows/test.yml)
